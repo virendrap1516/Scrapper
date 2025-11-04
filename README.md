@@ -31,3 +31,8 @@ python scrapper.py
 Woocommerce_Updated.csv ✅
 
 failed_urls.csv ⚠️
+
+## Output CSV 🎯 - 
+
+<img width="1693" height="1000" alt="Screenshot 2025-11-04 184041" src="https://github.com/user-attachments/assets/5fccacc0-2b00-4c4c-9102-41a743115499" />
+
